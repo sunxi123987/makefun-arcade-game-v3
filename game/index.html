@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMBERFALL — Catch the light. Burn the dark.</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #070a1a; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: system-ui, sans-serif; }
+  #wrap { position: relative; }
+  canvas { display: block; width: min(96vw, calc(96vh * 4 / 3)); height: auto; background: #0b1026; border-radius: 8px; }
+  #hint { position: absolute; left: 0; right: 0; bottom: -26px; text-align: center; color: #8fa3c8; font-size: 12px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="720"></canvas>
+  <div id="hint">WASD move &middot; mouse aim &middot; click / space fire &middot; shift dash &middot; P pause &middot; M mute</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
